@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de proveedores | PetCare</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <header class="admin-header">
+        <a href="panel.html" class="logo">PetCare<span>.</span></a>
+
+        <nav class="admin-nav">
+            <a href="panel.html">Panel</a>
+            <a href="usuarios.html">Usuarios</a>
+            <a href="proveedores.html" class="active">Proveedores</a>
+            <a href="categorias.html">Categorías</a>
+            <a href="reportes.html">Reportes</a>
+        </nav>
+
+        <button id="logoutButton" class="logout-button">
+            Cerrar sesión
+        </button>
+    </header>
+
+    <main class="admin-main">
+
+        <!-- ENCABEZADO -->
+        <section class="admin-welcome">
+            <div class="welcome-content">
+                <span class="welcome-label">ADMINISTRACIÓN DE PETCARE</span>
+
+                <h1>Gestión de proveedores</h1>
+
+                <p>
+                    Consulta los negocios registrados, revisa su
+                    información comercial y administra las
+                    solicitudes de aprobación.
+                </p>
+            </div>
+
+            <div class="welcome-icon">
+                🏥
+            </div>
+        </section>
+
+        <!-- LISTADO DE PROVEEDORES -->
+        <section class="admin-dashboard">
+
+            <div class="dashboard-heading">
+                <h2>Proveedores registrados</h2>
+                <p>
+                    Consulta los datos comerciales y el estado
+                    actual de cada proveedor.
+                </p>
+            </div>
+
+            <div class="admin-search">
+                <span>🔎</span>
+
+                <input
+                    type="text"
+                    id="providerSearch"
+                    placeholder="Buscar por nombre o ciudad..."
+                >
+            </div>
+
+            <div id="providersList" class="admin-providers-grid">
+                <p>Cargando proveedores...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="admin-footer">
+        <p>© 2026 PetCare. Cuidamos a quienes más quieres. 🐾</p>
+    </footer>
+
+    <script type="module" src="../js/admin.js"></script>
+
+</body>
+</html>
+

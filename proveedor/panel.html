@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel del proveedor | PetCare</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/proveedor.css">
+</head>
+<body>
+
+    <header class="provider-header">
+
+        <a href="panel.html" class="logo">
+            PetCare<span>.</span>
+        </a>
+
+        <nav class="provider-nav">
+            <a href="panel.html" class="active">Panel</a>
+            <a href="solicitudes.html">Solicitudes</a>
+            <a href="perfil.html">Mi perfil</a>
+            <a href="reportes.html">Reportes</a>
+        </nav>
+
+        <button id="logoutButton" class="logout-button">
+            Cerrar sesión
+        </button>
+
+    </header>
+
+    <main class="provider-main">
+
+        <section class="provider-welcome">
+            <div>
+                <span class="welcome-label">PANEL DE NEGOCIO</span>
+                <h1>Hola, <span id="providerName">Proveedor</span></h1>
+                <p>Administra tu negocio y mantente al día con tus solicitudes.</p>
+            </div>
+
+            <a href="perfil.html" class="primary-button">
+                Editar mi negocio
+            </a>
+        </section>
+
+        <section class="provider-stats">
+
+            <article class="stat-card">
+                <span class="stat-icon">📩</span>
+                <div>
+                    <p>Solicitudes pendientes</p>
+                    <h2 id="pendingCount">0</h2>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon">📅</span>
+                <div>
+                    <p>Citas aceptadas</p>
+                    <h2 id="acceptedCount">0</h2>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon">⭐</span>
+                <div>
+                    <p>Calificación</p>
+                    <h2 id="providerRating">--</h2>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="provider-content">
+
+            <div class="provider-section-heading">
+                <div>
+                    <h2>Actividad reciente</h2>
+                    <p>Consulta el movimiento de tu negocio.</p>
+                </div>
+
+                <a href="solicitudes.html">Ver solicitudes</a>
+            </div>
+
+            <div id="recentRequests" class="recent-requests">
+                <p>Preparando información...</p>
+            </div>
+
+        </section>
+
+        <section class="provider-tip">
+            <div>
+                <h3>💡 Mantén tu perfil actualizado</h3>
+                <p>Una descripción completa y buenos datos de contacto ayudan a los clientes a encontrar tu negocio.</p>
+            </div>
+
+            <a href="perfil.html">Completar perfil</a>
+        </section>
+
+    </main>
+
+    <footer class="user-footer">
+        <p>© 2026 PetCare. Cuidamos a quienes más quieres.</p>
+    </footer>
+
+    <script type="module" src="../js/proveedor.js"></script>
+
+</body>
+</html>

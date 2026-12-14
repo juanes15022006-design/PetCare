@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitudes | PetCare</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/proveedor.css">
+</head>
+<body>
+
+    <header class="provider-header">
+        <a href="panel.html" class="logo">PetCare<span>.</span></a>
+
+        <nav class="provider-nav">
+            <a href="panel.html">Panel</a>
+            <a href="solicitudes.html" class="active">Solicitudes</a>
+            <a href="perfil.html">Mi perfil</a>
+            <a href="reportes.html">Reportes</a>
+        </nav>
+
+        <button id="logoutButton" class="logout-button">
+            Cerrar sesión
+        </button>
+    </header>
+
+    <main class="provider-main">
+
+        <section class="page-heading">
+            <div>
+                <span class="welcome-label">GESTIÓN DE SERVICIOS</span>
+                <h1>Solicitudes recibidas</h1>
+                <p>Administra las solicitudes de los clientes y organiza tus servicios.</p>
+            </div>
+        </section>
+
+        <section class="requests-tabs">
+            <button class="request-tab active" data-status="pendiente">
+                Por responder
+            </button>
+
+            <button class="request-tab" data-status="aceptada">
+                Aceptadas
+            </button>
+
+            <button class="request-tab" data-status="rechazada">
+                Rechazadas
+            </button>
+        </section>
+
+        <section class="requests-section">
+
+            <div class="section-heading">
+                <h2 id="requestsTitle">Solicitudes por responder</h2>
+                <p>Revisa los detalles antes de tomar una decisión.</p>
+            </div>
+
+            <div id="providerRequestsList" class="requests-grid">
+                <p>Cargando solicitudes...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="user-footer">
+        <p>© 2026 PetCare. Cuidamos a quienes más quieres.</p>
+    </footer>
+
+    <script type="module" src="../js/proveedor.js"></script>
+
+</body>
+</html>
