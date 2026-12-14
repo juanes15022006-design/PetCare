@@ -1,0 +1,252 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #6C8F72;
+    --primary-dark: #496B50;
+    --background: #FAF9F6;
+    --white: #FFFFFF;
+    --text: #303B32;
+    --text-light: #727B73;
+    --border: #E8E9E4;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* ENCABEZADO */
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.navigation {
+    display: flex;
+    gap: 35px;
+}
+
+.navigation a,
+.login-link {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navigation a:hover,
+.login-link:hover {
+    color: var(--primary);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.register-button,
+.primary-button {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 9px;
+    background-color: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.register-button:hover,
+.primary-button:hover {
+    background-color: var(--primary-dark);
+}
+
+/* SECCIÓN PRINCIPAL */
+.hero {
+    min-height: 540px;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    margin-bottom: 22px;
+    font-size: 52px;
+    line-height: 1.15;
+}
+
+.hero-content p {
+    margin-bottom: 30px;
+    color: var(--text-light);
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* ESPACIO DE IMAGEN */
+.hero-image {
+    width: 430px;
+    height: 350px;
+    flex-shrink: 0;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    border-radius: 25px;
+    background-color: #E6EEE5;
+}
+
+.image-placeholder span {
+    font-size: 100px;
+}
+
+.image-placeholder p {
+    color: var(--primary-dark);
+    font-weight: bold;
+}
+
+/* SERVICIOS */
+.services {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: var(--white);
+}
+
+.services h2 {
+    margin-bottom: 45px;
+    font-size: 32px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 35px 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background-color: var(--background);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.service-card span {
+    font-size: 40px;
+}
+
+.service-card h3 {
+    margin: 18px 0 10px;
+}
+
+.service-card p {
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    padding: 25px;
+    text-align: center;
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 768px) {
+    .header {
+        padding: 20px 6%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .header-actions {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 55px 7%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services h2 {
+        font-size: 26px;
+    }
+}
